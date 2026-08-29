@@ -1,0 +1,47 @@
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather Outfit Suggester</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>🌤️ Weather Outfit Suggester</h1>
+
+        <p>Get a simple outfit suggestion based on today's weather.</p>
+
+        <div class="card">
+            <h2>What should I wear today?</h2>
+
+            <p id="weatherText">
+                Click the button to check your local weather.
+            </p>
+
+            <button onclick="getWeather()">
+                Check Today's Weather
+            </button>
+
+            <div id="suggestion"></div>
+        </div>
+
+    </div>
+
+    <script>
+        function getWeather() {
+            document.getElementById("weatherText").innerText =
+                "Checking your local weather...";
+
+            document.getElementById("suggestion").innerHTML =
+                "<h3>👕 Outfit Suggestion</h3>" +
+                "<p>Light and comfortable clothes are a good choice today.</p>" +
+                "<p>☀️ Don't forget sun protection!</p>";
+        }
+    </script>
+
+</body>
+</html> .
