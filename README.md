@@ -1,4 +1,4 @@
-#My Hackathon Project
+#My Hackathon Project.
 This is our project for the hackathon.
 Team:SD131
 Description:Hyperlocal Weather-Based Outfit Suggester
